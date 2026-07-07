@@ -8,7 +8,9 @@ optionally cleaned up (punctuation, filler removal) by Claude.
 
 ## Download & install
 
-1. Open the **[latest release](https://github.com/nickgolden23-homie/Whispr-releases/releases/latest)** and download **`Whispr-Setup-*.zip`**.
+1. Open the **[latest release](https://github.com/nickgolden23-homie/Whispr-releases/releases/latest)** and,
+   under **Assets**, download **`Whispr-Setup-*.zip`**.
+   *(Ignore the "Source code (zip/tar.gz)" links — GitHub adds those automatically; they are not the app.)*
 2. Right-click the zip → **Properties → Unblock** → OK, then extract it.
 3. Run **`Install.bat`**.
 4. Windows may warn about an unrecognized app (Whispr isn't code-signed) — click **More info → Run anyway**.
